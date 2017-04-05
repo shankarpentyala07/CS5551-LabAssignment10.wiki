@@ -1,6 +1,6 @@
 Welcome to the CS5551-LabAssignment10 wiki!
 
-Create Rest Services for MongoDb!
+Create Rest Services, and the database used is MongoDB!
 
 1.Registration Page:
 
