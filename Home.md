@@ -40,3 +40,7 @@ Create Rest Services, and the database used is MongoDB!
 
 9.Update Log 
 ![](https://github.com/shankarpentyala07/CS5551-LabAssignment10/blob/master/Documentation/updatelog.JPG)
+
+10.AWS deployment is failing due to error below
+
+![](https://github.com/shankarpentyala07/CS5551-LabAssignment10/blob/master/Documentation/aws.JPG)
